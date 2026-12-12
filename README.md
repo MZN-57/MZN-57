@@ -17,7 +17,8 @@ I build practical AI systems end to end: from data ingestion and model training 
 | [**Document Q&A with RAG**](https://github.com/MZN-57/document-qa-rag) | Question answering over documents using embeddings, vector search and retrieval-augmented generation | Python · Embeddings · Vector DB |
 | [**Aspect-Based Sentiment Analysis**](https://github.com/MZN-57/NLU_project) | Fine-tuned Qwen2.5-1.5B-Instruct with LoRA to extract aspects and sentiment from SemEval laptop reviews | Hugging Face · LoRA · PyTorch |
 | **Speech Emotion Recognition** | Multi-branch 1D-CNN classifying 7 emotions on RAVDESS from MFCC, Mel-spectrogram and Chroma features | TensorFlow/Keras · Librosa |
-| [**Arabic Auto-Complete**](https://github.com/MZN-57/NLP2) | Arabic next-word prediction using statistical language modeling | Python · NLP |
+| [**Arabic Auto-Complete**](https://github.com/MZN-57/NLP2) | Arabic next-word prediction by fine-tuning AraGPT2 on the SANAD news corpus, with a Gradio demo | Transformers · AraGPT2 · Gradio |
+| [**Spam Classification with Ensembles**](https://github.com/MZN-57/AML) | Bagging, boosting and stacking on TF-IDF features; stacking reaches 98.6% accuracy | scikit-learn · XGBoost · NLTK |
 | [**Neuroevolution for Digit Recognition**](https://github.com/MZN-57/EA) | Training neural networks on MNIST with Differential Evolution and genetic algorithms vs. backpropagation | NumPy · scikit-learn |
 
 ## 🛠️ Tech Stack
