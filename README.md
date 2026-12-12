@@ -14,7 +14,7 @@ I build practical AI systems end to end: from data ingestion and model training 
 |---|---|---|
 | **Gusteau – AI Restaurant Management System** *(Graduation Project)* | Full-stack restaurant platform with a RAG recipe assistant, demand forecasting, dynamic pricing, recommendations and market-basket analysis | FastAPI · Gemini · Qdrant · Prophet · Node.js · React · Docker |
 | [**Resume NER API on AWS**](https://github.com/MZN-57/ACLOUDWS2) | BERT-based Named Entity Recognition served as a FastAPI service and deployed on AWS EC2, tuned to run stably on a 1 GB instance | Transformers · PyTorch · FastAPI · AWS |
-| [**Document Q&A with RAG**](https://github.com/MZN-57/document-qa-rag) | Question answering over documents using embeddings, vector search and retrieval-augmented generation | Python · Embeddings · Vector DB |
+| [**Document Q&A with RAG**](https://github.com/MZN-57/document-qa-rag) | *(In progress)* Question answering over PDFs with RAG; experiment-driven ingestion pipeline (layout-aware parsing, cleaning verified against the source) | Python · PyMuPDF · Embeddings · Vector DB |
 | [**Aspect-Based Sentiment Analysis**](https://github.com/MZN-57/NLU_project) | Fine-tuned Qwen2.5-1.5B-Instruct with LoRA to extract aspects and sentiment from SemEval laptop reviews | Hugging Face · LoRA · PyTorch |
 | **Speech Emotion Recognition** | Multi-branch 1D-CNN classifying 7 emotions on RAVDESS from MFCC, Mel-spectrogram and Chroma features | TensorFlow/Keras · Librosa |
 | [**Arabic Auto-Complete**](https://github.com/MZN-57/NLP2) | Arabic next-word prediction by fine-tuning AraGPT2 on the SANAD news corpus, with a Gradio demo | Transformers · AraGPT2 · Gradio |
